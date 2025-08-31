@@ -1,0 +1,46 @@
+
+.foot-link{
+    background-color: rgb(105, 177, 240);
+    color: blue;
+    text-decoration: none;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+nav{
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+header{
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-end;  
+    margin-bottom: 20px;
+}
+
+main{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+footer{
+    display: flex;
+    justify-content: end; 
+    margin-top: 20px;
+}
+
+.nav-link{
+    font-size: 20px;
+    margin: 5px;
+}
+
+.b-link{
+    font-size: 18px;
+    margin: 5px 0;
+}
